@@ -49,7 +49,7 @@ random.seed(2024)
 # 1. Enhanced Data Generation Module
 # ============================
 
-def generate_drug_crime_data(num_records=3000, start_year=2018):
+def generate_drug_crime_data(num_records=5000, start_year=2018):
     """
     Generate simulated drug crime data - based on real case distributions
     Enhanced for better classification performance
@@ -960,7 +960,7 @@ def create_simplified_figures_6_to_14(df, results_reg, results_clf):
         G_arch.add_edge(components[conn[0]], components[conn[1]])
     
     pos_arch = nx.circular_layout(G_arch)
-    nx.draw_networkx_nodes(G_arch, pos_arch, ax=ax9a, node_size=3000, 
+    nx.draw_networkx_nodes(G_arch, pos_arch, ax=ax9a, node_size=5000, 
                           node_color='lightgreen', alpha=0.8, edgecolors='black')
     nx.draw_networkx_edges(G_arch, pos_arch, ax=ax9a, arrows=True, 
                           arrowsize=25, width=2.5, alpha=0.7, edge_color='blue')
@@ -1501,7 +1501,7 @@ def create_remaining_optimized_figures(df, results_reg, results_clf): #11-14
 
 # Generate enhanced data
 print("Generating enhanced drug crime data...")
-drug_crime_data = generate_drug_crime_data(3000)
+drug_crime_data = generate_drug_crime_data(5000)
 drug_crime_data.to_csv('drug_crime_dataset.csv', index=False, encoding='utf-8')
 print("Enhanced drug crime dataset generated and saved as drug_crime_dataset.csv")
 print(f"Data shape: {drug_crime_data.shape}")

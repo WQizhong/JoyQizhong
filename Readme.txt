@@ -1,46 +1,47 @@
 Generating enhanced drug crime data...
 Enhanced drug crime dataset generated and saved as drug_crime_dataset.csv
-Data shape: (3000, 23)
+Data shape: (5000, 23)
 
 Data sample:
        Case_ID Incident_Date  ... Case_Risk_Level  Sentence_Months
-0  DR201871615    2022-02-26  ...               5              141
-1  DR201838590    2018-04-12  ...               5              210
-2  DR201817665    2023-03-11  ...               5              188
-3  DR201863343    2020-09-29  ...               5              173
-4  DR201895554    2018-09-21  ...               5               97
+0  DR201871615    2024-11-01  ...               5              141
+1  DR201838590    2022-03-10  ...               5              210
+2  DR201817665    2023-07-15  ...               5              188
+3  DR201863343    2021-05-08  ...               5              173
+4  DR201895554    2018-04-17  ...               5               97
 
 [5 rows x 23 columns]
 
 Performing enhanced data preprocessing...
-Regression task - Training set shape: (2400, 18), Test set shape: (600, 18)
-Classification task - Training set shape: (2400, 25), Test set shape: (600, 25)
+Regression task - Training set shape: (4000, 18), Test set shape: (1000, 18)
+Classification task - Training set shape: (4000, 25), Test set shape: (1000, 25)
 
 Training regression models...
 Training Random Forest regression model...
-Random Forest - R2: 0.9562, RMSE: 18.20, CV_R2: 0.9445
+Random Forest - R2: 0.9651, RMSE: 16.16, CV_R2: 0.9573
 Training Gradient Boosting regression model...
-Gradient Boosting - R2: 0.9746, RMSE: 13.84, CV_R2: 0.9726
+Gradient Boosting - R2: 0.9837, RMSE: 11.02, CV_R2: 0.9786
 Training XGBoost regression model...
-XGBoost - R2: 0.9710, RMSE: 14.80, CV_R2: 0.9638
+XGBoost - R2: 0.9803, RMSE: 12.13, CV_R2: 0.9733
 Training LightGBM regression model...
-[LightGBM] [Info] Auto-choosing row-wise multi-threading, the overhead of testing was 0.000397 seconds.
+[LightGBM] [Info] Auto-choosing row-wise multi-threading, the overhead of testing was 0.000282 seconds.
 You can set `force_row_wise=true` to remove the overhead.
 And if memory is not enough, you can set `force_col_wise=true`.
-LightGBM - Accuracy: 0.5750, Precision: 0.5747, Recall: 0.5750, F1: 0.5748
+
+LightGBM - Accuracy: 0.6060, Precision: 0.6082, Recall: 0.6060, F1: 0.6070
 
 Regression Model Performance Comparison:
-               Model        MAE       RMSE        R2     CV_R2
-3           LightGBM   7.952690  11.357298  0.982935  0.973481
-1  Gradient Boosting   9.095557  13.843375  0.974646  0.972621
-2            XGBoost   9.312430  14.799514  0.971023  0.963796
-0      Random Forest  11.957590  18.201157  0.956172  0.944527
+               Model       MAE       RMSE        R2     CV_R2
+3           LightGBM  7.245191  10.808075  0.984369  0.981527
+1  Gradient Boosting  7.486868  11.020327  0.983749  0.978559
+2            XGBoost  7.966418  12.126593  0.980322  0.973311
+0      Random Forest  9.912249  16.155922  0.965073  0.957284
 
 Classification Model Performance Comparison:
-           Model  Accuracy  Precision    Recall  F1-Score  CV_Accuracy
-0  Random Forest  0.636667   0.623973  0.636667  0.621798     0.609167
-1        XGBoost  0.591667   0.586195  0.591667  0.588348     0.600833
-2       LightGBM  0.575000   0.574689  0.575000  0.574843     0.595000
+           Model  Accuracy  Precision  Recall  F1-Score  CV_Accuracy
+0  Random Forest     0.608   0.598661   0.608  0.599982      0.61550
+2       LightGBM     0.606   0.608166   0.606  0.606966      0.58475
+1        XGBoost     0.566   0.564037   0.566  0.564938      0.58300
 
 Starting comprehensive visualization generation...
 
